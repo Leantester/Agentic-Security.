@@ -1,0 +1,56 @@
+{
+  "entities": {
+    "ShadowAiTool": {
+      "properties": {
+        "id": { "type": "string", "maxLength": 50 },
+        "name": { "type": "string", "maxLength": 100 },
+        "category": { "type": "string", "maxLength": 50 },
+        "department": { "type": "string", "maxLength": 50 },
+        "riskScore": { "type": "number" },
+        "status": { "type": "string", "maxLength": 30 },
+        "firstSeen": { "type": "string", "maxLength": 30 },
+        "dataExfilRisk": { "type": "string", "maxLength": 20 }
+      }
+    },
+    "AgentChannel": {
+      "properties": {
+        "id": { "type": "string", "maxLength": 50 },
+        "sourceAgent": { "type": "string", "maxLength": 100 },
+        "targetAgent": { "type": "string", "maxLength": 100 },
+        "mtlsStatus": { "type": "string", "maxLength": 50 },
+        "policyEnforced": { "type": "boolean" },
+        "lastAction": { "type": "string", "maxLength": 200 },
+        "integrityHash": { "type": "string", "maxLength": 100 },
+        "status": { "type": "string", "maxLength": 30 }
+      }
+    },
+    "ThreatFeedItem": {
+      "properties": {
+        "id": { "type": "string", "maxLength": 50 },
+        "title": { "type": "string", "maxLength": 200 },
+        "source": { "type": "string", "maxLength": 50 },
+        "severity": { "type": "string", "maxLength": 20 },
+        "cve": { "type": "string", "maxLength": 50 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "timestamp": { "type": "string", "maxLength": 30 }
+      }
+    }
+  },
+  "firestore": {
+    "shadow_ai_tools": {
+      "schema": "ShadowAiTool",
+      "read": "true",
+      "write": "true"
+    },
+    "agent_channels": {
+      "schema": "AgentChannel",
+      "read": "true",
+      "write": "true"
+    },
+    "threat_feed": {
+      "schema": "ThreatFeedItem",
+      "read": "true",
+      "write": "true"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /shadow_ai_tools/{toolId} {
+      allow read, write: if true;
+    }
+    match /agent_channels/{channelId} {
+      allow read, write: if true;
+    }
+    match /threat_feed/{feedId} {
+      allow read, write: if true;
+    }
+    match /test/connection {
+      allow read, write: if true;
+    }
+  }
+}

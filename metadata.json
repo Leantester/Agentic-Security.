@@ -1,0 +1,6 @@
+{
+  "name": "GuardAI Enterprise",
+  "description": "Autonomous AI Governance, Shadow AI Discovery, Agent-to-Agent Security & DevSecOps Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
